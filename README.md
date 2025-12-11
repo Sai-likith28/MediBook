@@ -28,14 +28,15 @@ MediBook is a full-stack appointment booking application connecting patients wit
 ### Frontend
 1.  `cd frontend`
 2.  `npm install`
-3.  `npm run dev` (Runs on port 5173)
+3.  Create `.env` and set `VITE_API_URL=http://localhost:3000` (or your backend URL)
+4.  `npm run dev` (Runs on port 5173)
 
 ## Deployment
 1.  **Backend**: Deploy to any Node.js host (Render, Railway). Set `MONGODB_URI`.
 2.  **Frontend**: Run `npm run build` in `/frontend`. Serve the `/dist` folder statically (Vercel, Netlify).
 
 ## Demo Credentials
--   **Admin Login**: `admin@medibook.com` / `admin123`
+-   **Admin Login**: `admin` / `admin123`
 -   **Patient**: Register via UI
 
 ## Verification
